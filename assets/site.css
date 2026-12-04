@@ -3239,9 +3239,6 @@ a.sol-go{text-decoration:none}
 
 
 .dshow-stage{-webkit-mask-image:linear-gradient(90deg,#000 93%,transparent);mask-image:linear-gradient(90deg,#000 93%,transparent)}
-html[data-theme=dark] .dshow{--bg:#141418;--bg-2:#101013;--line:rgba(255,255,255,.12);--line-2:rgba(255,255,255,.2);--ink:#f3f3f5;--fg:#d6d8dd;--fg-2:#b3b7bf;--fg-3:#8f949c;color-scheme:dark;background:#141418;border-color:rgba(255,255,255,.14)}
-html[data-theme=dark] .dshow .chrome{background:#1a1b20;border-color:rgba(255,255,255,.1)}
-html[data-theme=dark] .dshow .chrome i{background:#3a3c44}
 
 
 html[data-theme=dark] body :is([class^="s3-"],[class*=" s3-"]){--bg:#1b1c21;--bg-2:#16171b;--bg-3:#212228;--line:#34363e;--line-2:#474a53;--ink:#f3f3f5;--fg:#d6d8dd;--fg-2:#b3b7bf;--fg-3:#8f949c;
@@ -3291,12 +3288,11 @@ html[data-theme=dark] .s3-dom .lic{background:#24252b}
 html[data-theme=dark] .s3-vgrid .vg-plate{background-color:rgba(30,31,37,.65)}
 html[data-theme=dark] .s3-vgrid .vg-slot{border-color:#5a4652;background:rgba(30,31,37,.75)}
 html[data-theme=dark] .s3-vgrid .vg-cell.ok .s3-box{--top:#1f3d2f;--front:#2c5a45;--side:#24493a;--edge:#3f8a63}
-html[data-theme=dark] .dshow .dshow-tabs{background:#141418;border-color:rgba(255,255,255,.12)}
-html[data-theme=dark] .dshow .dshow-tabs button{color:#b3b7bf}
-html[data-theme=dark] .dshow .dshow-tabs button.on{color:#fff}
 
 
 html[data-theme=dark] .s3-web .card.h,html[data-theme=dark] .s3 .s3-web .card.h{background:rgba(236,103,17,.2);border-color:var(--accent);color:#fff}
 html[data-theme=dark] .s3-web .card.h small{color:#ffcfae}
-html[data-theme=dark] .dshow .dshow-tabs button.on{background:#1c1d22;color:#fff}
 
+
+/* ===== v80 ===== */
+.fx-n{display:inline-block;width:12px;height:2px;border-radius:2px;background:#c9c4bb;vertical-align:middle}html[data-theme=dark] .fx-n{background:#5a5d66}
