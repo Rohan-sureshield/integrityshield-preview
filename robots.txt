@@ -1,5 +1,4 @@
+# Not launched yet: keep everything out of search and AI crawlers.
+# Set LAUNCH = True in shell.py and rebuild to open the site.
 User-agent: *
-Allow: /
-Disallow: /checkout/
-
-Sitemap: https://integrityshield.io/sitemap.xml
+Disallow: /

@@ -1,400 +1,478 @@
-<!doctype html>
-<html lang="en" data-route="blog" data-root="../">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Exclusion &amp; COI Compliance Guides | IntegrityShield Blog</title>
-<meta name="description" content="Practical guides for compliance officers on OIG, SAM, and state Medicaid exclusion screening, CMS Open Payments, conflicts of interest, and licensing.">
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Exclusion and conflict of interest compliance guides | IntegrityShield</title>
+<meta name="description" content="Guides for compliance officers on OIG and SAM checks, state Medicaid exclusion lists, CMS Open Payments, Stark Law, and continuous licensure monitoring.">
 <link rel="canonical" href="https://integrityshield.io/blog/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IntegrityShield">
-<meta property="og:title" content="Exclusion &amp; COI Compliance Guides | IntegrityShield Blog">
-<meta property="og:description" content="Practical guides for compliance officers on OIG, SAM, and state Medicaid exclusion screening, CMS Open Payments, conflicts of interest, and licensing.">
+<meta property="og:title" content="Exclusion and conflict of interest compliance guides | IntegrityShield">
+<meta property="og:description" content="Guides for compliance officers on OIG and SAM checks, state Medicaid exclusion lists, CMS Open Payments, Stark Law, and continuous licensure monitoring.">
 <meta property="og:url" content="https://integrityshield.io/blog/">
-<meta property="og:image" content="https://integrityshield.io/assets/dash-ses.webp">
+<meta property="og:image" content="https://integrityshield.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Exclusion &amp; COI Compliance Guides | IntegrityShield Blog">
-<meta name="twitter:description" content="Practical guides for compliance officers on OIG, SAM, and state Medicaid exclusion screening, CMS Open Payments, conflicts of interest, and licensing.">
-<link rel="icon" href="../assets/logo.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://integrityshield.io/#sureshield", "name": "SureShield, Inc.", "url": "https://sure-shield.com", "telephone": "1-800-604-1354", "email": "info@sureshield.ai", "address": {"@type": "PostalAddress", "streetAddress": "3343 Peachtree Rd NE, Ste 145-1564", "addressLocality": "Atlanta", "addressRegion": "GA", "postalCode": "30326", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/company/sureshield", "https://x.com/ShieldSure", "https://www.youtube.com/@sureshieldinc4561", "https://www.instagram.com/sureshield.ai", "https://www.facebook.com/people/SureShield-Inc/61584576941329/"]}, {"@type": "WebSite", "@id": "https://integrityshield.io/#site", "name": "IntegrityShield", "url": "https://integrityshield.io/", "publisher": {"@id": "https://integrityshield.io/#sureshield"}}, {"@type": "WebPage", "name": "Exclusion & COI Compliance Guides | IntegrityShield Blog", "url": "https://integrityshield.io/blog/", "description": "Practical guides for compliance officers on OIG, SAM, and state Medicaid exclusion screening, CMS Open Payments, conflicts of interest, and licensing.", "isPartOf": {"@id": "https://integrityshield.io/#site"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://integrityshield.io/"}, {"@type": "ListItem", "position": 2, "name": "Exclusion & COI Compliance Guides", "item": "https://integrityshield.io/blog/"}]}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='9' fill='%235B3FD9'/%3E%3Cpath d='M9.5 16.5l4.4 4.3L22.5 12' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25.5' cy='6.5' r='4.5' fill='%23F5871F' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/dm-sans.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
-<script>(function(){var d=document.documentElement,q=location.search.indexOf('intro=1')>-1,seen=false;if(d.dataset.route!=='home')return;try{seen=!!sessionStorage.getItem('ixSeen');sessionStorage.setItem('ixSeen','1')}catch(e){}if((q||!seen)&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('intro-on','intro-hold');})();</script>
-<script>try{if(localStorage.getItem('is-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<script>(function(){var d=document.documentElement;d.classList.add("js");try{if(localStorage.getItem("is-theme")==="dark"){d.setAttribute("data-mode","dark")}}catch(e){}})();</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://integrityshield.io/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Blog",
+   "item": "https://integrityshield.io/blog/"
+  }
+ ]
+}
+</script>
 </head>
 <body>
-<template id="intro-tpl"><div class="ixs" id="intro" aria-hidden="true">
-  <div class="ix-bg" id="ixBg"></div>
-  <div class="ix-scan"></div>
-  <div class="wrap ix-in">
-    <p class="ix-kick">A question for compliance teams</p>
-    <div class="ix-q">
-      <span class="ix-line ix-l1"><span class="ix-sw a"><span class="ix-w">Are</span> <span class="ix-w">you</span> <span class="ix-w">facing</span></span><span class="ix-sw b">We have</span></span>
-      <span class="ix-slot" id="ixSlot"></span>
-      <span class="ix-line ix-l3"><span class="ix-sw a"><span class="ix-w">right now?</span></span><span class="ix-sw b ix-brand"><b>Integrity</b>Shield.</span></span>
-    </div>
-    <p class="ix-count"><span>Tonight: <b>5,252</b> names</span><span><b>100+</b> sources</span><span class="m"><b>1</b> real match</span></p>
-  </div>
-  <button type="button" class="ix-skip">Skip intro</button>
-  <i class="ix-edge"></i>
-</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-mark" viewBox="0 0 32 32"><rect x="2" y="2" width="28" height="28" rx="9" fill="#5B3FD9"/><path d="M9.5 16.500l4.400 4.300L22.500 12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25.500" cy="6.500" r="4.500" fill="#F5871F" style="stroke:var(--bg)" stroke-width="2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 12 12"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 20 20"><path d="M4 10.5 8.2 14.5 16 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-gap" viewBox="0 0 20 20"><path d="M4 10h3m3 0h0m3 0h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
 
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6.5" width="12.5" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.5 10.5 5-3v9l-5-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.5 5.3 3.5 8.5s-1.1 6-3.5 8.5c-2.4-2.5-3.5-5.3-3.5-8.5s1.1-6 3.5-8.5Z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4.5 7 7.5 6 7.5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.2 3.8h2.6l1.4 4.1-2 1.4a11 11 0 0 0 5.5 5.5l1.4-2 4.1 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 5.2 6a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.5 15.5 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6.5 3.5h7l4 4v13h-11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M13.5 3.5v4h4M9 12h6M9 15.5h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 21 19.5H3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 10v4.5M12 17v.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.8 19.5c.6-3.3 3.1-5.2 6.2-5.2s5.6 1.9 6.2 5.2M15.5 5.2a3.4 3.4 0 0 1 0 6.6M17.5 14.6c2 .6 3.3 2.3 3.7 4.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M4.5 20.5v-15l8-2v17M12.5 8.5l7 2v10M3 20.5h18M7.5 8.5v.01M7.5 12v.01M7.5 15.5v.01M15.5 13.5v.01M15.5 17v.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m11 11 8.5-8.5M16.5 5.5l2.5 2.5M14 8l2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="4" y="13" width="16" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 7.5v.01M8 16.5v.01" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 6H15a3.5 3.5 0 0 1 0 7H9a3.5 3.5 0 0 0 0 7h6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="2.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 6v12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6M5 12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3.5v4M15 3.5v4M6.5 7.5h11V11a5.5 5.5 0 0 1-11 0ZM12 16.5v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 9.5h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 0 1-13 5.1M4.5 12a7.5 7.5 0 0 1 13-5.1M17.5 3.5v3.4h-3.4M6.5 20.5v-3.4h3.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-left" viewBox="0 0 20 20"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 20 20"><path d="M7.5 4.5 13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5.5 21V4M5.5 4.5h11l-2 4 2 4h-11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-handshake" viewBox="0 0 24 24"><path d="m3 11 4-4 5 2 5-2 4 4-7 7a1.6 1.6 0 0 1-2.2 0Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9.5 13.5 2 2M12 11l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 20 20"><path d="M7 4.5h8.5V13M15.5 4.5 5 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sparkdot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor"/><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2 3"/></symbol>
+</svg>
 
-</template>
+<a class="skip" href="#main">Skip to main content</a>
 
+<header class="site-header" id="site-header">
+  <i class="progress" aria-hidden="true"></i>
+  <div class="wrap site-header__in">
+    <a class="brand" href="../"><img class="brand__img lg--l" src="../assets/logos/integrityshield.webp" width="261" height="64" alt="IntegrityShield home" fetchpriority="high" decoding="async"><img class="brand__img lg--d" src="../assets/logos/integrityshield-dark.webp" width="261" height="64" alt="" aria-hidden="true" fetchpriority="high" decoding="async"></a>
 
-<header class="nav" id="nav">
-  <button type="button" class="skip-link" data-skip>Skip to main content</button>
-  <div class="nav-bar">
-    <a class="brand" href="../" aria-label="IntegrityShield by SureShield, home"><img class="logo-img" src="../assets/logo.png" alt="IntegrityShield" width="147" height="36"></a>
-    <nav class="nav-links" aria-label="Primary">
-      <div class="dd" id="dd">
-        <button class="nl" id="ddBtn" aria-expanded="false" aria-controls="ddPanel">Solutions <svg width="14" height="14" viewBox="0 0 12 12" fill="none"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <div class="dd-panel mega" id="ddPanel" role="menu">
-          <div class="mm-col"><p class="dd-group" role="presentation">Primary IntegrityShield solutions</p>
-          <a class="dd-item" data-mm="hses" href="../ses/" data-nav="ses" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c.8-3.6 3.2-5.5 6-5.5s5.2 1.9 6 5.5"/><path d="m15 9 2 2 4-4"/></svg></span><span><b>Healthcare Sanctions &amp; Exclusions</b><small class="dd-code">IntegrityShield-HSES</small><small>Nightly checks against 100+ exclusion lists</small></span></a>
-          <a class="dd-item" data-mm="coi" href="../coi/" data-nav="coi" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="M8.5 7h3a3 3 0 0 1 3 3v4a3 3 0 0 0 1 2"/></svg></span><span><b>Conflict of Interest</b><small class="dd-code">IntegrityShield-COI</small><small>Find vendor payments to your practitioners</small></span></a>
-          <a class="dd-item" data-mm="lcm" href="../licensure/" data-nav="licensure" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M14.5 10h4M14.5 13h3"/></svg></span><span><b>Licensure &amp; Credential Management</b><small class="dd-code">IntegrityShield-LCM</small><small>License checks and alerts before expiry</small></span></a>
-          </div>
-          <div class="mm-col"><p class="dd-group" role="presentation">Free scanning tools and reports</p>
-          <a class="dd-item dd-sm" data-mm="php" href="https://phphealthcare.sure-shield.com/" target="_blank" rel="noopener" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.1L4 16.8V20h3.2l5.2-5.2a4 4 0 0 0 5.1-5.3l-2.4 2.4-2.2-.4-.4-2.2z" stroke-linejoin="round"/></svg></span><span><b>PHP2Shell scan for healthcare<span class="ext" aria-hidden="true">↗</span></b><small class="dd-code">Free scan and report</small><small>Check your internet-facing systems</small></span></a>
-          <a class="dd-item dd-sm" data-mm="cah" href="https://us-healthcare-cyber-resilience-report.sure-shield.com/" target="_blank" rel="noopener" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.1L4 16.8V20h3.2l5.2-5.2a4 4 0 0 0 5.1-5.3l-2.4 2.4-2.2-.4-.4-2.2z" stroke-linejoin="round"/></svg></span><span><b>Cyber Resilience Report<span class="ext" aria-hidden="true">↗</span></b><small class="dd-code">Free scan and report</small><small>US hospital attack-surface report</small></span></a>
-          <a class="dd-item dd-sm" data-mm="m365" href="https://m365reports.sure-shield.com/" target="_blank" rel="noopener" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.1L4 16.8V20h3.2l5.2-5.2a4 4 0 0 0 5.1-5.3l-2.4 2.4-2.2-.4-.4-2.2z" stroke-linejoin="round"/></svg></span><span><b>Microsoft 365 Security Snapshot<span class="ext" aria-hidden="true">↗</span></b><small class="dd-code">Free scan and report</small><small>Your Microsoft 365 security report</small></span></a>
-          </div>
-          <div class="mm-stage" data-k="idle" aria-hidden="true">
-            <svg viewBox="0 0 260 170" class="mm-svg mm-morph"><g class="mm-strokes"><path/><path/><path/><path/><path/><path/><path/><path/><path/><path/><path/><path/><path/><path/><path/><path/><path/><path/></g><g class="lb lb-hses"><text x="186" y="85.5">Match</text></g><g class="lb lb-coi"><text x="54" y="126" class="lbl">Vendor</text><text x="206" y="126" class="lbl">Doctor</text><text x="130" y="50.5">Payment found</text></g><g class="lb lb-lcm"><text x="132" y="85.5">Active</text><text x="130" y="151.5">Renew in 30 days</text></g><g class="lb lb-php"><text x="57" y="124" class="lbl">Internet</text><text x="171" y="165" class="lbl">Your public servers</text><text x="230" y="93.5">Exposed</text></g><g class="lb lb-cah"><text x="129" y="41.5">Exposure</text><text x="132" y="158" class="lbl">Hospitals compared</text></g><g class="lb lb-m365"><text x="186" y="108" class="big">52%</text><text x="186" y="130" class="lbl">Secure Score</text></g></svg>
-            <div class="mm-cap"><b data-mm-t>IntegrityShield</b><p data-mm-d>Integrity screening for healthcare. Point at a solution or free tool to see what it does.</p></div>
-          </div>
-        </div>
-      </div>
-      <div class="dd" id="dd3">
-        <button class="nl" id="dd3Btn" aria-expanded="false" aria-controls="dd3Panel">Partner with us <svg width="14" height="14" viewBox="0 0 12 12" fill="none"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <div class="dd-panel pt2" id="dd3Panel" role="menu">
-          <div class="pt2-col"><p class="dd-group" role="presentation">Partner with us</p><a class="dd-item" href="../partners/" data-ptgo="#pt-list" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 12.5 5.5 10a2.1 2.1 0 0 1 0-3l2-2a2.1 2.1 0 0 1 3 0L12 6.5M16 11.5l2.5 2.5a2.1 2.1 0 0 1 0 3l-2 2a2.1 2.1 0 0 1-3 0L12 17.5M9 15l6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Partners we work with</b><small>TimeSmart.AI, HapiCare, and Compliancy Group</small></span></a><a class="dd-item" href="../partners/" data-ptgo="#pt-int" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/><path d="M10 7.5h3.5a2 2 0 0 1 2 2V13M14 16.5h-3.5a2 2 0 0 1-2-2V11" stroke-linecap="round"/></svg></span><span><b>Integrations</b><small>Workday, MD-Staff, contract and billing systems</small></span></a><a class="dd-item" href="../partners/" data-ptgo="#pt-api" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3 4.5 6v5.5c0 4.4 3.1 8.2 7.5 9.5 4.4-1.3 7.5-5.1 7.5-9.5V6z"/><path d="M8.5 12.5 11 15l4.5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>API licensing</b><small>Integrate IntegrityShield into your products</small></span></a></div>
-          <div class="pt2-col pt2-roles"><p class="dd-group pt2-h" role="presentation"><span>Who IntegrityShield helps</span><a href="../roles/" data-nav="roles" class="pt2-all">See all <span aria-hidden="true">→</span></a></p><div class="pt2-pair"><a class="dd-role" href="../roles/" data-rolego="#role-compliance" role="menuitem" title="Compliance officers"><span class="dr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><span>Compliance officers</span></a><a class="dd-role" href="../roles/" data-rolego="#role-hr" role="menuitem" title="HR and onboarding"><span class="dr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c.8-3.6 3.3-5.5 6.5-5.5 1.3 0 2.5.3 3.5.9M18 14v6M15 17h6"/></svg></span><span>HR and onboarding</span></a></div><div class="pt2-pair"><a class="dd-role" href="../roles/" data-rolego="#role-cred" role="menuitem" title="Credentialing and medical staff"><span class="dr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M14.5 10h4M14.5 13h3"/></svg></span><span>Credentialing</span></a><a class="dd-role" href="../roles/" data-rolego="#role-supply" role="menuitem" title="Supply chain and procurement"><span class="dr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg></span><span>Procurement</span></a></div><div class="pt2-pair"><a class="dd-role" href="../roles/" data-rolego="#role-finance" role="menuitem" title="Finance and revenue cycle"><span class="dr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9.2c-.6-1-1.7-1.6-3-1.6-1.7 0-3 .9-3 2.2 0 3 6 1.6 6 4.6 0 1.3-1.3 2.3-3 2.3-1.4 0-2.6-.7-3.1-1.8M12 6v1.6M12 16.7v1.5"/></svg></span><span>Finance and billing</span></a><a class="dd-role" href="../roles/" data-rolego="#role-legal" role="menuitem" title="Risk and legal"><span class="dr-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 8h14"/><path d="m5 8-3 6a3 3 0 0 0 6 0zM19 8l-3 6a3 3 0 0 0 6 0z"/></svg></span><span>Risk and legal</span></a></div></div>
-        </div>
-      </div>
-      <a class="nl" href="../pricing/" data-nav="pricing">Pricing</a>
-      <div class="dd" id="dd4">
-        <button class="nl" id="dd4Btn" aria-expanded="false" aria-controls="dd4Panel">Why IntegrityShield <svg width="14" height="14" viewBox="0 0 12 12" fill="none"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <div class="dd-panel" id="dd4Panel" role="menu">
-          <a class="dd-item" href="../why/" data-nav="why" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><span><b>Why choose us</b><small>What sets IntegrityShield apart</small></span></a>
-          <a class="dd-item" href="../security/" data-nav="security" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span><b>Security &amp; trust</b><small>How we protect the data you screen</small></span></a>
-        </div>
-      </div>
-      <div class="dd" id="dd2">
-        <button class="nl" id="dd2Btn" aria-expanded="false" aria-controls="dd2Panel">About <svg width="14" height="14" viewBox="0 0 12 12" fill="none"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <div class="dd-panel ab-mega" id="dd2Panel" role="menu">
-          <div class="ab-col"><p class="dd-group" role="presentation">About IntegrityShield</p><a class="dd-item" data-ab="about" href="../about/" data-nav="about" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></span><span><b>About us</b><small>Our story, mission, and values</small></span></a><a class="dd-item" data-ab="team" href="../team/" data-nav="team" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c.7-3.4 3-5 6-5s5.3 1.6 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.4.2 4.2 1.8 4.8 4.8"/></svg></span><span><b>Our team</b><small>The people behind IntegrityShield</small></span></a><a class="dd-item" data-ab="contact" href="../contact/" data-nav="contact" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span><b>Contact us</b><small>Demos, support, and partnerships</small></span></a></div>
-          <div class="ab-stage" data-k="about" aria-hidden="true">
-            <div class="abs abs-about">
-              <p class="abs-k">SureShield, Atlanta</p>
-              <ol class="abs-tl"><li><b>20+ years</b><span>building compliance software</span></li><li><b>2018</b><span>SureShield is founded</span></li><li><b>3 solutions</b><span>HSES, COI, and LCM</span></li><li><b>1 platform</b><span>screen once, see everything</span></li></ol>
-              <p class="abs-q">“Safer patient care begins with a trusted healthcare network.”</p>
-            </div>
-            <div class="abs abs-team"><div class="abt-deck"></div><div class="abt-dots"></div></div>
-            <div class="abs abs-contact">
-              <div class="abc-v abc-info on">
-                <div class="abc-t"><span class="abc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><small>Call sales</small><b>1-800-604-1354</b></span></div>
-                <div class="abc-t"><span class="abc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span><small>Email us</small><b>info@sureshield.ai</b></span></div>
-                <div class="abc-t"><span class="abc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><small>Headquarters</small><b>Atlanta, Georgia</b></span></div>
-              </div>
-              <div class="abc-v abc-cal">
-                <p class="abc-h">See IntegrityShield in <span>30 minutes.</span></p>
-                <div class="abc-card"><div class="abc-m"><b data-abm></b><span>‹ ›</span></div><div class="abc-g" data-abg></div><div class="abc-slots"><i>10:00 AM</i><i class="on">2:30 PM</i></div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="dd" id="dd5">
-        <button class="nl" id="dd5Btn" aria-expanded="false" aria-controls="dd5Panel">Resources <svg width="14" height="14" viewBox="0 0 12 12" fill="none"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <div class="dd-panel" id="dd5Panel" role="menu">
-          <a class="dd-item" href="../blog/" data-nav="blog" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4M8 12h8M8 16h6"/></svg></span><span><b>Blog</b><small>Compliance guides and webinar recaps</small></span></a>
-          <a class="dd-item" href="../faq/" data-nav="faq" role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.4M12 17h.01"/></svg></span><span><b>FAQs</b><small>Answers, grouped by solution</small></span></a>
-          <a class="dd-item" href="../contact/" data-webgo role="menuitem"><span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="m10 9 4 2-4 2z"/><path d="M8 21h8"/></svg></span><span><b>Webinars</b><small>Live sessions and how to join</small></span></a>
-        </div>
-      </div>
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="../platform/">Platform</a></li>
+        <li class="nav__item"><button class="nav__btn" type="button" aria-expanded="false" aria-controls="mega-products">Products <svg aria-hidden="true"><use href="#i-chev"/></svg></button></li>
+        <li class="nav__item"><button class="nav__btn" type="button" aria-expanded="false" aria-controls="mega-solutions">Solutions <svg aria-hidden="true"><use href="#i-chev"/></svg></button></li>
+        <li class="nav__item"><a class="nav__link" href="../pricing/">Pricing</a></li>
+        <li class="nav__item"><button class="nav__btn" type="button" aria-expanded="false" aria-controls="mega-resources">Resources <svg aria-hidden="true"><use href="#i-chev"/></svg></button></li>
+        <li class="nav__item"><button class="nav__btn" type="button" aria-expanded="false" aria-controls="mega-company">Company <svg aria-hidden="true"><use href="#i-chev"/></svg></button></li>
+      </ul>
     </nav>
-    <div class="nav-r">
-      <a class="btn ghost sm login" href="https://app.sure-shield.com/" rel="noopener">Log in</a>
-      <a class="btn primary sm" href="../contact/" data-nav="contact" data-touch>Get in touch</a>
-      <button class="btn ghost sm menu-btn" id="menuBtn" aria-expanded="false" aria-controls="msheet">Menu</button>
-    </div>
-    <div class="msheet" id="msheet">
-      <p class="ms-h">Solutions</p>
-      <a href="../ses/">Healthcare Sanctions &amp; Exclusions <small>HSES</small></a>
-      <a href="../coi/">Conflict of Interest <small>COI</small></a>
-      <a href="../licensure/">Licensure &amp; Credential Management <small>LCM</small></a>
-      <a href="https://phphealthcare.sure-shield.com/" target="_blank" rel="noopener" class="m-tool">PHP2Shell scan for healthcare <small>Free ↗</small></a>
-      <a href="https://us-healthcare-cyber-resilience-report.sure-shield.com/" target="_blank" rel="noopener" class="m-tool">Cyber Resilience Report <small>Free ↗</small></a>
-      <a href="https://m365reports.sure-shield.com/" target="_blank" rel="noopener" class="m-tool">Microsoft 365 Security Snapshot <small>Free ↗</small></a>
-      <p class="ms-h">Company</p>
-      <a href="../partners/">Partner with us <small>Partners and integrations</small></a>
-      <a href="../roles/">Who IntegrityShield helps</a>
-      <a href="../pricing/">Pricing <small>All plans</small></a>
-      <a href="../why/">Why IntegrityShield</a>
-      <a href="../security/">Security &amp; trust</a>
-      <a href="../about/">About us</a>
-      <a href="../team/">Our team</a>
-      <p class="ms-h">Resources</p>
-      <a href="../blog/">Blog</a>
-      <a href="../faq/">FAQs</a>
-      <a href="../contact/" data-webgo>Webinars</a>
-      <a href="https://app.sure-shield.com/" rel="noopener">Log in <small>Customer portal</small></a>
-      <a href="../contact/" class="ms-cta">Get in touch</a>
+
+    <div class="header-tools">
+      <a class="login btn btn--line btn--small" href="https://app.sure-shield.com/">Log in</a>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch color theme">
+        <svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <a class="btn btn--small header-demo" href="../demo/">Book a demo</a>
+      <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
   </div>
-  <button type="button" class="theme-btn theme-box" id="themeBtn" aria-pressed="false" aria-label="Dark mode" title="Dark mode"><svg class="ic-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" stroke-linejoin="round"/></svg><svg class="ic-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke-linecap="round"/></svg></button>
+
+  <div class="mega mega--products" id="mega-products" aria-label="Products">
+    <div class="wrap mega__in">
+      <a class="pcard is-hses" href="../products/hses/">
+        <span class="pcard__code">HSES</span>
+        <span class="pcard__kind">Sanctions and exclusions screening</span>
+        <span class="pcard__desc">Nightly checks against 100+ exclusion lists.</span>
+        <span class="go">Explore HSES <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="pcard is-hcoi" href="../products/hcoi/">
+        <span class="pcard__code">HCOI</span>
+        <span class="pcard__kind">Conflict of interest screening</span>
+        <span class="pcard__desc">Find vendor payments to your practitioners.</span>
+        <span class="go">Explore HCOI <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="pcard is-hlcm" href="../products/hlcm/">
+        <span class="pcard__code">HLCM</span>
+        <span class="pcard__kind">Licensure and credential monitoring</span>
+        <span class="pcard__desc">License checks and alerts before expiry.</span>
+        <span class="go">Explore HLCM <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <div>
+        <p class="mega__title">Free checks</p>
+        <ul class="mlist">
+          <li><a href="../free-checks/#exclusion">Exclusion name screen</a></li>
+          <li><a href="../free-checks/#conflict">Open Payments conflict check</a></li>
+          <li><a href="../free-checks/#license">License verification</a></li>
+          <li><a href="../products/">All products <small>How the three work together</small></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="mega mega--solutions" id="mega-solutions" aria-label="Solutions">
+    <div class="wrap mega__in">
+      <div>
+        <p class="mega__title">By role</p>
+        <ul class="mlist mlist--2">
+          <li><a href="../solutions/compliance/">Compliance officers</a></li>
+          <li><a href="../solutions/human-resources/">HR and onboarding</a></li>
+          <li><a href="../solutions/credentialing/">Credentialing and medical staff</a></li>
+          <li><a href="../solutions/supply-chain/">Supply chain and procurement</a></li>
+          <li><a href="../solutions/finance/">Finance and revenue cycle</a></li>
+          <li><a href="../solutions/risk-and-legal/">Risk and legal</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="mega__title">By organization</p>
+        <ul class="mlist">
+          <li><a href="../solutions/hospitals-and-health-systems/">Hospitals and health systems</a></li>
+          <li><a href="../solutions/physician-groups/">Physician groups and practices</a></li>
+          <li><a href="../solutions/acos/">ACOs and value-based care organizations</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="mega__title">Overview</p>
+        <ul class="mlist">
+          <li><a href="../solutions/">Who IntegrityShield helps <small>One screening platform. Multiple teams. Shared accountability.</small></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="mega mega--small" id="mega-resources" aria-label="Resources">
+    <div class="wrap mega__in">
+      <ul class="mlist"><li><a href="../blog/">Blog <small>Compliance guides and webinar recaps</small></a></li></ul>
+      <ul class="mlist"><li><a href="../faq/">FAQs <small>Answers, grouped by product</small></a></li></ul>
+      <ul class="mlist"><li><a href="../webinars/">Webinars <small>Live sessions and how to join</small></a></li></ul>
+    </div>
+  </div>
+
+  <div class="mega mega--small" id="mega-company" aria-label="Company">
+    <div class="wrap mega__in">
+      <ul class="mlist">
+        <li><a href="../why/">Why IntegrityShield <small>What sets IntegrityShield apart</small></a></li>
+        <li><a href="../about/">About us <small>Our story, mission, and values</small></a></li>
+      </ul>
+      <ul class="mlist">
+        <li><a href="../team/">Our team <small>The people behind IntegrityShield</small></a></li>
+        <li><a href="../security/">Security and trust <small>How we protect the data you screen</small></a></li>
+      </ul>
+      <ul class="mlist">
+        <li><a href="../partners/#partners">Partners we work with <small>TimeSmart.AI, HapiCare, and Compliancy Group</small></a></li>
+        <li><a href="../partners/#integrations">Integrations <small>Workday, MD-Staff, contract and billing systems</small></a></li>
+        <li><a href="../partners/#api-licensing">API licensing <small>Integrate IntegrityShield into your products</small></a></li>
+        <li><a href="../contact/">Contact us <small>Demos, support, and partnerships</small></a></li>
+      </ul>
+    </div>
+  </div>
 </header>
 
-<!-- ============ HOME ============ -->
-<main class="page" id="page-home" data-route="home" hidden><template id="home-tpl">
-  <section class="hero">
-    <div class="wrap hero-top">
-      <div class="scanbar intro" style="--d:0">
-        <span class="sb-lbl"><i class="sb-dot"></i>All monitoring records screened 24 / 7</span>
-        <div class="sb-track" aria-hidden="true"><div class="sb-row" id="sbRow"></div><i class="sb-beam" id="sbBeam"></i></div>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="drawer__scrim" data-close></div>
+  <div class="drawer__panel">
+    <div class="drawer__top">
+      <a class="brand" href="../"><img class="brand__img lg--l" src="../assets/logos/integrityshield.webp" width="261" height="64" alt="IntegrityShield home" loading="lazy" decoding="async"><img class="brand__img lg--d" src="../assets/logos/integrityshield-dark.webp" width="261" height="64" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
+      <button class="icon-btn" type="button" aria-label="Close menu" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="drawer__views">
+      <div class="dview is-active" data-view="root">
+        <a href="../platform/">Platform</a>
+        <button class="drill" type="button" data-to="products">Products <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button class="drill" type="button" data-to="solutions">Solutions <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <a href="../pricing/">Pricing</a>
+        <button class="drill" type="button" data-to="resources">Resources <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button class="drill" type="button" data-to="company">Company <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <a href="https://app.sure-shield.com/">Log in</a>
+      </div>
+      <div class="dview" data-view="products">
+        <button class="back" type="button" data-to="root">Back</button>
+        <a href="../products/hses/"><span>HSES <small>Sanctions and exclusions screening</small></span></a>
+        <a href="../products/hcoi/"><span>HCOI <small>Conflict of interest screening</small></span></a>
+        <a href="../products/hlcm/"><span>HLCM <small>Licensure and credential monitoring</small></span></a>
+        <a href="../products/">All products</a>
+        <h3>Free checks</h3>
+        <a href="../free-checks/#exclusion">Exclusion name screen</a>
+        <a href="../free-checks/#conflict">Open Payments conflict check</a>
+        <a href="../free-checks/#license">License verification</a>
+      </div>
+      <div class="dview" data-view="solutions">
+        <button class="back" type="button" data-to="root">Back</button>
+        <h3>By role</h3>
+        <a href="../solutions/compliance/">Compliance officers</a>
+        <a href="../solutions/human-resources/">HR and onboarding</a>
+        <a href="../solutions/credentialing/">Credentialing and medical staff</a>
+        <a href="../solutions/supply-chain/">Supply chain and procurement</a>
+        <a href="../solutions/finance/">Finance and revenue cycle</a>
+        <a href="../solutions/risk-and-legal/">Risk and legal</a>
+        <h3>By organization</h3>
+        <a href="../solutions/hospitals-and-health-systems/">Hospitals and health systems</a>
+        <a href="../solutions/physician-groups/">Physician groups and practices</a>
+        <a href="../solutions/acos/">ACOs and value-based care organizations</a>
+        <a href="../solutions/">Solutions overview</a>
+      </div>
+      <div class="dview" data-view="resources">
+        <button class="back" type="button" data-to="root">Back</button>
+        <a href="../blog/">Blog</a>
+        <a href="../faq/">FAQs</a>
+        <a href="../webinars/">Webinars</a>
+      </div>
+      <div class="dview" data-view="company">
+        <button class="back" type="button" data-to="root">Back</button>
+        <a href="../why/">Why IntegrityShield</a>
+        <a href="../about/">About us</a>
+        <a href="../team/">Our team</a>
+        <a href="../security/">Security and trust</a>
+        <a href="../partners/">Partner with us</a>
+        <a href="../contact/">Contact us</a>
       </div>
     </div>
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1 class="intro" style="--d:1"><span class="h1-kw">Integrity screening software</span>Catch and manage<br>integrity exceptions<br><span class="hl">before they put your organization at risk.</span></h1>
-        <p class="lede intro" style="--d:2">Protect healthcare payments with continuous screening across your provider and partner network. IntegrityShield helps you verify that the people and organizations involved in patient care, billing, and operations meet applicable compliance requirements. Screen providers, employees, contractors, vendors, and business partners against exclusion lists and licensing board records, and review CMS Open Payments disclosures for potential conflicts of interest. Identify issues early to reduce the risk of improper payments and protect your organization’s revenue.</p>
-      </div>
-      <div class="film hero-film intro" id="film" style="--d:3">
-      <div class="film-card has-video" id="filmCard">
-        <video id="introVideo" playsinline preload="none" data-src="assets/integrityshield-overview.mp4" data-poster="assets/integrityshield-overview-poster.jpg" aria-label="IntegrityShield overview video"><track kind="subtitles" srclang="en" label="English" data-src="assets/integrityshield-overview.en.vtt"></video>
-        <div class="vid-ph">
-          <span class="vid-tag">Overview · 0:43</span>
-          <div class="vid-c">
-            <div class="vid-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></div>
-            <span class="vplay-lbl" aria-hidden="true">Watch the overview · 0:43</span>
-            <b class="vid-title">Watch the overview</b>
-            <span class="vid-sub">See how IntegrityShield screens every record, every night.</span>
-          </div>
-          <div class="vid-bar"><span id="vidTime">0:00</span><div class="vid-track"><span id="vidProg"></span></div><span>0:43</span></div>
-        </div>
-        <button type="button" class="film-hit" id="filmPlay" aria-label="Play the IntegrityShield overview video"></button>
-        <button type="button" class="svid-cc film-cc" aria-pressed="false" aria-label="Subtitles" title="Subtitles"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect x="1" y="1" width="20" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="11" y="11.3" text-anchor="middle" font-size="7.5" font-weight="700" font-family="system-ui,sans-serif" fill="currentColor">CC</text></svg></button>
-        <button type="button" class="film-close" id="filmClose" aria-label="Close the video"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-      </div>
-      </div>
+    <div class="drawer__foot">
+      <a class="btn" href="../demo/">Book a demo</a>
+      <a class="btn btn--line" href="../free-checks/">Try the free check</a>
     </div>
-    <div class="wrap sol-gos intro" style="--d:4">
-      <a class="sol-go" href="../ses/"><span class="sg-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c.8-3.6 3.2-5.5 6-5.5s5.2 1.9 6 5.5"/><path d="m15 9 2 2 4-4"/></svg></span><span>Explore Healthcare Sanctions &amp; Exclusions</span><svg class="arr" width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a class="sol-go" href="../coi/"><span class="sg-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="M8.5 7h3a3 3 0 0 1 3 3v4a3 3 0 0 0 1 2"/></svg></span><span>Explore Conflict of Interest Screening</span><svg class="arr" width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a class="sol-go" href="../licensure/"><span class="sg-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M14.5 10h4M14.5 13h3"/></svg></span><span>Explore Licensure &amp; Credential Management</span><svg class="arr" width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
+  </div>
+</div>
 
-    <div class="wrap stage intro" style="--d:4">
-      <div class="console dshow" id="heroConsole">
-        <div class="chrome"><i></i><i></i><i></i><span class="ttl" id="dshowTtl">IntegrityShield · Sanctions &amp; Exclusions Dashboard</span></div>
-        <span class="sample dshow-tag">Illustrative data</span>
-        <div class="dshow-stage" aria-live="polite">
-          <img class="on" src="../assets/dash-ses.webp" data-src="assets/dash-ses.webp" alt="IntegrityShield-HSES dashboard: screening matches, matched case worklist, poor quality records, and integrity violations" width="1860" height="765" decoding="async">
-          <img data-src="assets/dash-coi.webp" alt="IntegrityShield-COI dashboard: providers receiving payments from supply chain vendors, matched vendors and potential COI issues" width="1860" height="765" decoding="async">
-          <img data-src="assets/dash-lic.webp" alt="IntegrityShield-LCM dashboard: credentials validity, professional conduct, verification, and license records" width="1860" height="765" decoding="async">
-        </div>
-        <div class="dshow-tabs" role="tablist" aria-label="Dashboard views">
-          <button type="button" role="tab" aria-selected="true" class="on" data-i="0"><span class="l">Sanctions &amp; Exclusions</span><span class="s">HSES</span><i></i></button>
-          <button type="button" role="tab" aria-selected="false" data-i="1"><span class="l">Conflict of Interest</span><span class="s">COI</span><i></i></button>
-          <button type="button" role="tab" aria-selected="false" data-i="2"><span class="l">Licensure &amp; Credentials</span><span class="s">LCM</span><i></i></button>
-        </div>
+<main id="main">
+<section class="phero phero--center k-violet" id="overview">
+    <i class="blob blob--a" aria-hidden="true"></i><i class="blob blob--b" aria-hidden="true"></i><i class="blob blob--c" aria-hidden="true"></i>
+    <div class="wrap phero__grid">
+      <div class="phero__copy">
+        <div data-rise style="--i:0"><nav class="crumbs" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../">Home</a></li><li><span aria-current="page">Blog</span></li></ol></nav></div>
+        <div data-rise style="--i:0"><p class="eyebrow">Compliance guides</p></div>
+        <h1 data-rise style="--i:1">Compliance guides for screening that <span class="flagged">holds up in an audit<i class="flagged__scan" aria-hidden="true"></i><i class="flagged__dot" aria-hidden="true"></i></span>.</h1>
+        <p class="lede" data-rise style="--i:2">Sanctions screening, exclusion monitoring, and conflict of interest compliance, explained for compliance officers: <strong>OIG and SAM checks, state Medicaid exclusion lists, and CMS Open Payments</strong>.</p>
+        
+        
       </div>
+      
     </div>
-
-    <div class="vitals"><svg class="vt-ecg" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true"><path class="b" d="M0 70 L70 70 L86 62 L100 70 L120 70 L130 82 L142 18 L154 96 L164 70 L196 70 L214 56 L236 70 L320 70 L390 70 L406 62 L420 70 L440 70 L450 82 L462 18 L474 96 L484 70 L516 70 L534 56 L556 70 L640 70 L710 70 L726 62 L740 70 L760 70 L770 82 L782 18 L794 96 L804 70 L836 70 L854 56 L876 70 L960 70 L1030 70 L1046 62 L1060 70 L1080 70 L1090 82 L1102 18 L1114 96 L1124 70 L1156 70 L1174 56 L1196 70 L1280 70 L1350 70 L1366 62 L1380 70 L1400 70 L1410 82 L1422 18 L1434 96 L1444 70 L1476 70 L1494 56 L1516 70 L1600 70"/><path class="p" pathLength="1000" d="M0 70 L70 70 L86 62 L100 70 L120 70 L130 82 L142 18 L154 96 L164 70 L196 70 L214 56 L236 70 L320 70 L390 70 L406 62 L420 70 L440 70 L450 82 L462 18 L474 96 L484 70 L516 70 L534 56 L556 70 L640 70 L710 70 L726 62 L740 70 L760 70 L770 82 L782 18 L794 96 L804 70 L836 70 L854 56 L876 70 L960 70 L1030 70 L1046 62 L1060 70 L1080 70 L1090 82 L1102 18 L1114 96 L1124 70 L1156 70 L1174 56 L1196 70 L1280 70 L1350 70 L1366 62 L1380 70 L1400 70 L1410 82 L1422 18 L1434 96 L1444 70 L1476 70 L1494 56 L1516 70 L1600 70"/></svg><div class="wrap vt-row" data-reveal><div class="vsn"><span class="vt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></svg></span><b>100+</b><span class="vt-l">Exclusion, licensing, and payments sources</span></div><div class="vsn"><span class="vt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><b>1 hour</b><span class="vt-l">To go live, from activation</span></div><div class="vsn"><span class="vt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7l6 6 3.5-3.5L20 16"/><path d="M15 16h5v-5"/></svg></span><b>Significant</b><span class="vt-l">Cost reduction compared with outsourcing</span></div><div class="vsn"><span class="vt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg></span><b>24 / 7</b><span class="vt-l">Monitoring with a complete audit trail</span></div></div></div>
   </section>
-
-  <div data-cta="home"></div>
-
-  <!-- solutions -->
-  <section class="sec sol" id="modules">
+<section class="section" id="articles" style="padding-top:0">
     <div class="wrap">
-      <div class="sol-intro">
-        <div class="sol-head" data-reveal>
-          <span class="bar">IntegrityShield Solutions</span>
-          <h2>Complete integrity <span class="mark">compliance oversight.</span></h2>
-          <p class="lede">IntegrityShield screens every record you monitor each night and uses identity matching to reduce false positives, so you can focus on matches that warrant review.</p>
-        </div>
-        <div class="cat-host" data-s3="catalog" role="img" aria-label="Monitoring records for physicians, NP/PA, vendors, and employees pass under three checks (HSES, COI, and LCM). True negatives are filed away; identity matches go to review with an alert"></div>
-      </div>
-      <div class="sol-list">
-        <article class="sol-card" data-reveal>
-          <div class="sol-top">
-            <span class="sol-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c.8-3.6 3.2-5.5 6-5.5s5.2 1.9 6 5.5"/><path d="m15 9 2 2 4-4"/></svg></span>
-            <div class="sol-id">
-              <span class="sol-tag">Healthcare Sanctions &amp; Exclusions Screening</span>
-              <h3>IntegrityShield<em>-HSES</em></h3>
-              <p>Know before it costs you. Every employee, vendor, and healthcare provider is screened nightly against OIG, SAM, and state Medicaid exclusion lists. Only true matches reach your desk, at a significantly lower cost than outsourcing.</p>
-              <div class="sol-bub"><span>Significant cost reduction</span><span>Be audit ready</span><span>Avoid penalties</span><span>Proactive risk mitigation</span></div>
-              <a class="mlink" href="../ses/">View solution <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            </div>
-            
-            <button class="sol-btn" aria-expanded="false" aria-controls="sol-ses"><span>Learn more</span><svg width="14" height="14" viewBox="0 0 12 12" fill="none"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          </div>
-          <div class="sol-more" id="sol-ses"><div class="sol-inner"><div class="sol-cols">
-            <div class="sol-what">
-              <span class="bar">What it does</span>
-              <ul class="checks"><li>Covers OIG LEIE, SAM.gov, and state Medicaid exclusion lists from official sources</li><li>Rescreens when a list updates or when you add or update a monitoring record</li><li>Match scoring reduces false positives</li><li>Real-time email alerts for identity matches that need attention</li><li>Audit trail and reports for every decision</li></ul>
-              <div class="cta-row"><a class="btn primary sm" href="../ses/">View IntegrityShield-HSES</a><a class="btn ghost sm" href="../pricing/" data-pr="ses">See pricing</a></div>
-            </div>
-            <div class="sol-vis" data-mv="ex"></div>
-          </div></div></div>
-        </article>
-        <article class="sol-card" data-reveal>
-          <div class="sol-top">
-            <span class="sol-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="M8.5 7h3a3 3 0 0 1 3 3v4a3 3 0 0 0 1 2"/></svg></span>
-            <div class="sol-id">
-              <span class="sol-tag">Conflict of Interest Screening</span>
-              <h3>IntegrityShield<em>-COI</em></h3>
-              <p>Detects, monitors, and validates financial relationships between your vendors and credentialed healthcare practitioners using CMS Open Payments, helping ensure undisclosed financial ties do not influence which device, drug, or service a patient receives.</p>
-              <div class="sol-bub"><span>Practitioners screened for industry payments</span><span>Reporting entities from 2013 to 2025</span><span>Less time to validate suspect cases</span><span>Lower administrative cost burden</span></div>
-              <a class="mlink" href="../coi/">View solution <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            </div>
-            
-            <button class="sol-btn" aria-expanded="false" aria-controls="sol-coi"><span>Learn more</span><svg width="14" height="14" viewBox="0 0 12 12" fill="none"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          </div>
-          <div class="sol-more" id="sol-coi"><div class="sol-inner"><div class="sol-cols">
-            <div class="sol-what">
-              <span class="bar">What it does</span>
-              <ul class="checks"><li>Matches vendors and credentialed practitioners against CMS Open Payments</li><li>Flags Stark Law and Anti-Kickback risk early</li><li>Checks a vendor or practitioner before you engage</li><li>Standardized case worklist from open to closed</li><li>Audit-ready reports by governing law</li></ul>
-              <div class="cta-row"><a class="btn primary sm" href="../coi/">View IntegrityShield-COI</a><a class="btn ghost sm" href="../pricing/" data-pr="coi">See pricing</a></div>
-            </div>
-            <div class="sol-vis coi" data-mv="coi"></div>
-          </div></div></div>
-        </article>
-        <article class="sol-card" data-reveal>
-          <div class="sol-top">
-            <span class="sol-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M14.5 10h4M14.5 13h3"/></svg></span>
-            <div class="sol-id">
-              <span class="sol-tag">Licensure &amp; Credential Management</span>
-              <h3>IntegrityShield<em>-LCM</em></h3>
-              <p>Live licensure and credential checks with automated primary source verification (PSV) documentation and continuous monitoring to keep licenses and credentials current and assure only properly qualified people deliver care, supporting patient safety.</p>
-              <div class="sol-bub"><span>Live primary source checks</span><span>Automated PSV documentation</span><span>Continuous monitoring</span><span>Alerts before re-verification</span></div>
-              <a class="mlink" href="../licensure/">View solution <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            </div>
-            
-            <button class="sol-btn" aria-expanded="false" aria-controls="sol-licensure"><span>Learn more</span><svg width="14" height="14" viewBox="0 0 12 12" fill="none"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          </div>
-          <div class="sol-more" id="sol-licensure"><div class="sol-inner"><div class="sol-cols">
-            <div class="sol-what">
-              <span class="bar">What it does</span>
-              <ul class="checks"><li>Live licensure and credential checks against primary sources</li><li>Automated primary source verification (PSV) documentation</li><li>Continuous monitoring for expirations and status changes</li><li>Alerts before a license or credential lapses</li></ul>
-              <div class="cta-row"><a class="btn primary sm" href="../licensure/">View IntegrityShield-LCM</a><a class="btn ghost sm" href="../pricing/" data-pr="licensure">See pricing</a></div>
-            </div>
-            <div class="sol-vis" data-mv="lic"></div>
-          </div></div></div>
-        </article>
-      </div>
+      <div data-blog>
+      <div class="bfilter reveal"><div class="fchips" role="group" aria-label="Filter by topic"><button type="button" data-cat-btn="all" aria-pressed="true">All <span>10</span></button><button type="button" data-cat-btn="0" aria-pressed="false">Sanctions and exclusions <span>4</span></button><button type="button" data-cat-btn="1" aria-pressed="false">Conflict of interest <span>3</span></button><button type="button" data-cat-btn="2" aria-pressed="false">Licensure <span>1</span></button><button type="button" data-cat-btn="3" aria-pressed="false">Compliance programs <span>1</span></button><button type="button" data-cat-btn="4" aria-pressed="false">Webinars <span>1</span></button></div><div class="search field"><label class="vh" for="blog-q">Search articles</label><svg aria-hidden="true"><use href="#i-search"/></svg><input id="blog-q" type="search" placeholder="Search articles, for example OIG or Open Payments"></div></div>
+      <div class="posts"><article class="post is-hses" id="oig-frequency" data-cat="0">
+          <p class="post__meta"><span>Sanctions and exclusions</span><span>7 min read</span></p>
+          <h3>How often should you check the OIG exclusion list? Monthly vs. continuous screening</h3>
+          <p>OIG points providers to monthly checks of the LEIE. Here is what monthly screening misses, and how continuous screening of employees, vendors, and contractors closes the gap.</p>
+          <div class="post__out" id="out-oig-frequency" hidden><p class="sample">In this article</p><ol><li>What OIG expects from exclusion screening</li><li>Where monthly checks leave gaps</li><li>How continuous screening works</li><li>Documenting every check for auditors</li></ol><p class="fnote">Full post coming soon.</p></div>
+          <button type="button" class="morebtn" data-toggle aria-expanded="false" aria-controls="out-oig-frequency" data-open="Hide outline" data-closed="Read article"><span data-label>Read article</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </article><article class="post is-hses" id="ofac-oig-sam" data-cat="0">
+          <p class="post__meta"><span>Sanctions and exclusions</span><span>6 min read</span></p>
+          <h3>OIG LEIE, SAM.gov, and state Medicaid lists: which lists cover what, and who must be screened</h3>
+          <p>Federal and state lists serve different purposes. A plain-English guide to the OIG List of Excluded Individuals/Entities, SAM.gov exclusions and state Medicaid exclusion lists, and how to screen against all of them at once.</p>
+          <div class="post__out" id="out-ofac-oig-sam" hidden><p class="sample">In this article</p><ol><li>The OIG LEIE</li><li>SAM.gov exclusions</li><li>State Medicaid exclusion lists</li><li>Screening all of them in one place</li></ol><p class="fnote">Full post coming soon.</p></div>
+          <button type="button" class="morebtn" data-toggle aria-expanded="false" aria-controls="out-ofac-oig-sam" data-open="Hide outline" data-closed="Read article"><span data-label>Read article</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </article><article class="post is-hses" id="state-medicaid" data-cat="0">
+          <p class="post__meta"><span>Sanctions and exclusions</span><span>8 min read</span></p>
+          <h3>State Medicaid exclusion lists: a 2026 guide for compliance officers</h3>
+          <p>Most states publish their own Medicaid exclusion or termination list. What they cover, how often they change, and why federal checks alone are not enough.</p>
+          <div class="post__out" id="out-state-medicaid" hidden><p class="sample">In this article</p><ol><li>Why state lists matter</li><li>How state lists differ</li><li>Keeping up with changes</li><li>Building state checks into nightly screening</li></ol><p class="fnote">Full post coming soon.</p></div>
+          <button type="button" class="morebtn" data-toggle aria-expanded="false" aria-controls="out-state-medicaid" data-open="Hide outline" data-closed="Read article"><span data-label>Read article</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </article><article class="post is-hcoi" id="open-payments" data-cat="1">
+          <p class="post__meta"><span>Conflict of interest</span><span>6 min read</span></p>
+          <h3>What is CMS Open Payments, and how do you use it for conflict of interest monitoring?</h3>
+          <p>Open Payments is the federal database of payments from drug and device makers to physicians and teaching hospitals. Here is how compliance teams use it to monitor conflicts of interest.</p>
+          <div class="post__out" id="out-open-payments" hidden><p class="sample">In this article</p><ol><li>What Open Payments includes</li><li>Who reports, and when</li><li>Matching vendors and practitioners</li><li>Turning payments into reviewable cases</li></ol><p class="fnote">Full post coming soon.</p></div>
+          <button type="button" class="morebtn" data-toggle aria-expanded="false" aria-controls="out-open-payments" data-open="Hide outline" data-closed="Read article"><span data-label>Read article</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </article><article class="post is-hcoi" id="hidden-relationships" data-cat="1">
+          <p class="post__meta"><span>Conflict of interest</span><span>7 min read</span></p>
+          <h3>How to detect hidden financial relationships between vendors and physicians</h3>
+          <p>Undisclosed vendor payments to credentialed practitioners create Stark Law and Anti-Kickback risk. A step-by-step approach to finding them before an auditor does.</p>
+          <div class="post__out" id="out-hidden-relationships" hidden><p class="sample">In this article</p><ol><li>Why relationships stay hidden</li><li>Building a vendor and practitioner list</li><li>Reviewing payments by amount, year, and type</li><li>Closing cases with evidence</li></ol><p class="fnote">Full post coming soon.</p></div>
+          <button type="button" class="morebtn" data-toggle aria-expanded="false" aria-controls="out-hidden-relationships" data-open="Hide outline" data-closed="Read article"><span data-label>Read article</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </article><article class="post is-hcoi" id="stark-aks" data-cat="1">
+          <p class="post__meta"><span>Conflict of interest</span><span>6 min read</span></p>
+          <h3>Stark Law and Anti-Kickback: what your conflict of interest program should document</h3>
+          <p>Disclosures, payment reviews, and case decisions: the records that show your conflict of interest monitoring works.</p>
+          <div class="post__out" id="out-stark-aks" hidden><p class="sample">In this article</p><ol><li>What regulators look for</li><li>Disclosure records</li><li>Payment review records</li><li>Case decisions and follow-up</li></ol><p class="fnote">Full post coming soon.</p></div>
+          <button type="button" class="morebtn" data-toggle aria-expanded="false" aria-controls="out-stark-aks" data-open="Hide outline" data-closed="Read article"><span data-label>Read article</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </article><article class="post k-violet" id="in-house" data-cat="3">
+          <p class="post__meta"><span>Compliance programs</span><span>5 min read</span></p>
+          <h3>Bringing sanctions screening in-house: cost, effort, and audit readiness</h3>
+          <p>Outsourced screening is expensive and slow to change. What it takes to run sanctions and exclusion screening in-house, and how teams significantly cut costs.</p>
+          <div class="post__out" id="out-in-house" hidden><p class="sample">In this article</p><ol><li>The real cost of outsourcing</li><li>What in-house screening needs</li><li>A one-hour baseline</li><li>Staying audit-ready</li></ol><p class="fnote">Full post coming soon.</p></div>
+          <button type="button" class="morebtn" data-toggle aria-expanded="false" aria-controls="out-in-house" data-open="Hide outline" data-closed="Read article"><span data-label>Read article</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </article><article class="post is-hses" id="vendors" data-cat="0">
+          <p class="post__meta"><span>Sanctions and exclusions</span><span>5 min read</span></p>
+          <h3>Sanctions and exclusion screening for vendors and contractors, not just employees</h3>
+          <p>Excluded vendors and contractors create the same exposure as excluded staff. How to build one screening program for your whole workforce and supply chain.</p>
+          <div class="post__out" id="out-vendors" hidden><p class="sample">In this article</p><ol><li>Where vendor exposure comes from</li><li>Screening contractors and new hires</li><li>One program, one audit trail</li></ol><p class="fnote">Full post coming soon.</p></div>
+          <button type="button" class="morebtn" data-toggle aria-expanded="false" aria-controls="out-vendors" data-open="Hide outline" data-closed="Read article"><span data-label>Read article</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </article><article class="post is-hlcm" id="licensure" data-cat="2">
+          <p class="post__meta"><span>Licensure</span><span>5 min read</span></p>
+          <h3>Primary source license verification: what continuous licensure monitoring should cover</h3>
+          <p>Expired and restricted licenses are an easy audit finding. What to look for in license and certification monitoring. HLCM is available now.</p>
+          <div class="post__out" id="out-licensure" hidden><p class="sample">In this article</p><ol><li>Primary source verification</li><li>Expirations and restrictions</li><li>Alerts before a license lapses</li></ol><p class="fnote">Full post coming soon.</p></div>
+          <button type="button" class="morebtn" data-toggle aria-expanded="false" aria-controls="out-licensure" data-open="Hide outline" data-closed="Read article"><span data-label>Read article</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </article><article class="post k-orange" id="webinar-recap" data-cat="4">
+          <p class="post__meta"><span>Webinars</span><span>4 min read</span></p>
+          <h3>Webinar recap: continuous sanctions and exclusion screening in practice</h3>
+          <p>Highlights and audience questions from our live session on continuous screening. The full recording goes to everyone who registers.</p>
+          <div class="post__out" id="out-webinar-recap" hidden><p class="sample">In this article</p><ol><li>What we covered</li><li>Audience questions</li><li>Watch the recording</li></ol><p class="fnote">Full post coming soon.</p></div>
+          <button type="button" class="morebtn" data-toggle aria-expanded="false" aria-controls="out-webinar-recap" data-open="Hide outline" data-closed="Read article"><span data-label>Read article</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </article></div>
+      <div class="empty" hidden>No articles match. Try another word, or <button type="button" class="linkbtn" data-clear>clear the filters</button>.</div>
+      <p class="fnote" style="margin-top:1.5rem"><span class="flag-note">[Content needed: full articles. Cards show summaries until the posts are written.]</span></p>
+    </div>
     </div>
   </section>
-  <div data-homebook></div>
-
-  <!-- sources -->
-  <section class="sec">
-    <div class="wrap sec-head src-head">
-      <h2 data-reveal>We monitor and screen against all federal, state, and <span class="mark">international exclusion databases.</span></h2>
-      <p class="lede" data-reveal>The IntegrityShield golden records database of known integrity violators is updated every night.</p>
-    </div>
-    <div class="wrap"><div class="marquee mq-box" aria-label="Monitored data sources">
-      <div class="mq" id="mq1"></div>
-      <div class="mq rev" id="mq2"></div>
-    </div></div>
-    <div class="wrap mq-key" aria-label="Source types"><span class="k-fed">Federal</span><span class="k-state">State</span><span class="k-data">Data sources</span></div>
-  </section>
-
-  <!-- integrations -->
-  <section class="sec" style="padding-top:0">
+<section class="section" id="newsletter-signup" aria-labelledby="h-news" style="padding-top:0">
     <div class="wrap">
-      <h2 data-reveal>An integrated solution across multiple <span class="mark">stakeholders and departments.</span></h2>
-      <p class="lede hub-lede" data-reveal>Significantly reduce your current costs and complexity compared with outsourcing. Screening and monitoring results are automatically routed through configurable workflows for each type of integrity check, protecting care quality, patient safety, and revenue.</p>
-      <div class="hub" data-reveal>
-        <div id="hubSvg"></div>
-        <div class="hub-key"><span><i style="background:var(--fg-3)"></i>Records in</span><span><i style="background:var(--accent)"></i>Results out</span></div>
+      <div class="proofcard k-violet reveal" style="align-items:start">
+        <span class="badge-ic" style="width:4.5rem;height:4.5rem"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+        <div style="display:grid;gap:1rem"><p class="eyebrow">Newsletter signup</p><h2 id="h-news" style="font-size:1.8rem">New guides, in your inbox.</h2><p>SureShield news, new offerings, and updates. Unsubscribe anytime.</p>
+          <div class="formbox"><form data-validate aria-label="Newsletter signup"><div class="fgrid"><div class="field f--wide"><label class="fl" for="bn-email">Work email <i aria-hidden="true">*</i></label><input id="bn-email" name="email" type="email" required autocomplete="email" placeholder="you@organization.org"><p class="ferr" id="bn-email-err" aria-live="polite"></p></div><div class="f--wide fstack">
+          <div><label class="ck" for="bn-consent"><input id="bn-consent" name="consent" type="checkbox" required data-msg="Agree to the Privacy Policy to continue."><span>I agree to the <a href="../privacy/">Privacy Policy</a>. <i aria-hidden="true">*</i></span></label><p class="ferr" id="bn-consent-err" aria-live="polite"></p></div></div></div><div class="factions" style="margin-top:1rem"><button class="btn" type="submit">Sign up</button></div></form><div class="done" role="status"><span class="done__ic" aria-hidden="true"><svg aria-hidden="true"><use href="#i-check"/></svg></span><h3>You’re on the list.</h3><p>SureShield news, new offerings, and updates will arrive at <b data-echo='email'>your inbox</b>.</p><button type="button" class="linkbtn" data-again>Add another email</button></div></div>
+        </div>
       </div>
     </div>
   </section>
-
-
-
-  <div data-blog="home"></div>
-  <section class="sec faq-sec" data-faq="home"></section>
-</template></main>
-
-<main class="page" id="page-ses" data-route="ses" hidden></main>
-<main class="page" id="page-coi" data-route="coi" hidden></main>
-<main class="page" id="page-licensure" data-route="licensure" hidden></main>
-<main class="page" id="page-pricing" data-route="pricing" hidden></main>
-<main class="page" id="page-why" data-route="why" hidden></main>
-<main class="page" id="page-about" data-route="about" hidden></main>
-<main class="page" id="page-team" data-route="team" hidden></main>
-<main class="page" id="page-blog" data-route="blog"><section class="wrap phero pg-hero has-bgfx"><div class="bgfx m0" aria-hidden="true"></div><h1><span class="bar h1-kw">Exclusion &amp; COI compliance guides</span>Compliance guides for screening that <span class="mark">holds up in an audit.</span></h1><p class="lede">Sanctions screening, exclusion monitoring, and conflict of interest compliance, explained for compliance officers: OIG and SAM checks, state Medicaid exclusion lists, and CMS Open Payments.</p></section>
-  <section class="sec blog-sec has-bgfx" style="padding-top:clamp(28px,4vw,40px)"><div class="bgfx m1" aria-hidden="true"></div><div class="wrap">
-    <div class="btools">
-      <label class="bsearch"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.7"></circle><path d="m14 14 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg><input type="search" placeholder="Search articles, for example OIG or Open Payments" aria-label="Search articles" data-bsearch=""></label>
-      <div class="bchips" role="tablist" aria-label="Filter by topic"><button type="button" class="bc on" data-bc="-1" aria-selected="true">All <span>10</span></button><button type="button" class="bc" data-bc="0" aria-selected="false">Sanctions &amp; exclusions <span>4</span></button><button type="button" class="bc" data-bc="1" aria-selected="false">Conflict of interest <span>3</span></button><button type="button" class="bc" data-bc="2" aria-selected="false">Licensure <span>1</span></button><button type="button" class="bc" data-bc="3" aria-selected="false">Compliance programs <span>1</span></button><button type="button" class="bc" data-bc="4" aria-selected="false">Webinars <span>1</span></button></div>
-    </div>
-    <p class="bcount note" aria-live="polite" data-bcount=""></p>
-    <h2 class="vh">Articles</h2>
-    <div class="bgrid" data-bgrid=""><article class="pcard big" data-reveal=""><button type="button" class="pc-hit" data-post="oig-frequency" aria-label="Read: How often should you check the OIG exclusion list? Monthly vs. continuous screening"></button>
-    <div class="pc-art c0" aria-hidden="true"><svg viewBox="0 0 400 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="214" y="22" width="150" height="112" rx="10" fill="#fff"></rect><rect x="228" y="38" width="96" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="42" r="6" fill="#3f9b6b"></circle><rect x="228" y="61" width="70" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="65" r="6" fill="#3f9b6b"></circle><rect x="228" y="84" width="84" height="9" rx="4.5" fill="#e5484d"></rect><circle cx="348" cy="88" r="6" fill="#e5484d"></circle><rect x="228" y="107" width="60" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="111" r="6" fill="#3f9b6b"></circle><path d="M110 26 152 40v34c0 26-18 44-42 52-24-8-42-26-42-52V40z" fill="#ec6711"></path><path d="m92 76 13 13 26-28" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="40" cy="128" r="46" fill="#f3a76f" opacity=".45"></circle></svg></div>
-    <div class="pc-body"><p class="pc-meta"><span class="chip acc">Sanctions &amp; exclusions</span><span>7 min read</span></p><h3>How often should you check the OIG exclusion list? Monthly vs. continuous screening</h3><p class="pc-ex">OIG points providers to monthly checks of the LEIE. Here is what monthly screening misses, and how continuous screening of employees, vendors, and contractors closes the gap.</p><span class="mlink">Read article <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div></article><article class="pcard" data-reveal=""><button type="button" class="pc-hit" data-post="ofac-oig-sam" aria-label="Read: OIG LEIE, SAM.gov, and state Medicaid lists: which lists cover what, and who must be screened"></button>
-    <div class="pc-art c0" aria-hidden="true"><svg viewBox="0 0 400 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="214" y="22" width="150" height="112" rx="10" fill="#fff"></rect><rect x="228" y="38" width="96" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="42" r="6" fill="#3f9b6b"></circle><rect x="228" y="61" width="70" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="65" r="6" fill="#3f9b6b"></circle><rect x="228" y="84" width="84" height="9" rx="4.5" fill="#e5484d"></rect><circle cx="348" cy="88" r="6" fill="#e5484d"></circle><rect x="228" y="107" width="60" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="111" r="6" fill="#3f9b6b"></circle><path d="M110 26 152 40v34c0 26-18 44-42 52-24-8-42-26-42-52V40z" fill="#ec6711"></path><path d="m92 76 13 13 26-28" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="40" cy="128" r="46" fill="#f3a76f" opacity=".45"></circle></svg></div>
-    <div class="pc-body"><p class="pc-meta"><span class="chip acc">Sanctions &amp; exclusions</span><span>6 min read</span></p><h3>OIG LEIE, SAM.gov, and state Medicaid lists: which lists cover what, and who must be screened</h3><p class="pc-ex">Federal and state lists serve different purposes. A plain-English guide to the OIG List of Excluded Individuals/Entities, SAM.gov exclusions, and state Medicaid exclusion lists, and how to screen against all of them at once.</p><span class="mlink">Read article <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div></article><article class="pcard" data-reveal=""><button type="button" class="pc-hit" data-post="state-medicaid" aria-label="Read: State Medicaid exclusion lists: a 2026 guide for compliance officers"></button>
-    <div class="pc-art c0" aria-hidden="true"><svg viewBox="0 0 400 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="214" y="22" width="150" height="112" rx="10" fill="#fff"></rect><rect x="228" y="38" width="96" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="42" r="6" fill="#3f9b6b"></circle><rect x="228" y="61" width="70" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="65" r="6" fill="#3f9b6b"></circle><rect x="228" y="84" width="84" height="9" rx="4.5" fill="#e5484d"></rect><circle cx="348" cy="88" r="6" fill="#e5484d"></circle><rect x="228" y="107" width="60" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="111" r="6" fill="#3f9b6b"></circle><path d="M110 26 152 40v34c0 26-18 44-42 52-24-8-42-26-42-52V40z" fill="#ec6711"></path><path d="m92 76 13 13 26-28" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="40" cy="128" r="46" fill="#f3a76f" opacity=".45"></circle></svg></div>
-    <div class="pc-body"><p class="pc-meta"><span class="chip acc">Sanctions &amp; exclusions</span><span>8 min read</span></p><h3>State Medicaid exclusion lists: a 2026 guide for compliance officers</h3><p class="pc-ex">Most states publish their own Medicaid exclusion or termination list. What they cover, how often they change, and why federal checks alone are not enough.</p><span class="mlink">Read article <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div></article><article class="pcard" data-reveal=""><button type="button" class="pc-hit" data-post="open-payments" aria-label="Read: What is CMS Open Payments, and how do you use it for conflict of interest monitoring?"></button>
-    <div class="pc-art c1" aria-hidden="true"><svg viewBox="0 0 400 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M120 74 C 170 20, 240 128, 290 74" stroke="#7a2a5f" stroke-width="3" fill="none" stroke-dasharray="7 7"></path><rect x="44" y="44" width="96" height="60" rx="10" fill="#fff"></rect><rect x="58" y="58" width="44" height="8" rx="4" fill="#c9a2bb"></rect><rect x="58" y="74" width="66" height="8" rx="4" fill="#e9dbe4"></rect><rect x="270" y="44" width="96" height="60" rx="10" fill="#fff"></rect><circle cx="294" cy="74" r="12" fill="#c9a2bb"></circle><rect x="314" y="64" width="40" height="8" rx="4" fill="#5c1f47"></rect><rect x="314" y="80" width="30" height="8" rx="4" fill="#e9dbe4"></rect><circle cx="205" cy="74" r="22" fill="#5c1f47"></circle><text x="205" y="82" text-anchor="middle" font-size="22" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">$</text></svg></div>
-    <div class="pc-body"><p class="pc-meta"><span class="chip acc">Conflict of interest</span><span>6 min read</span></p><h3>What is CMS Open Payments, and how do you use it for conflict of interest monitoring?</h3><p class="pc-ex">Open Payments is the federal database of payments from drug and device makers to physicians and teaching hospitals. Here is how compliance teams use it to monitor conflicts of interest.</p><span class="mlink">Read article <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div></article><article class="pcard" data-reveal=""><button type="button" class="pc-hit" data-post="hidden-relationships" aria-label="Read: How to detect hidden financial relationships between vendors and physicians"></button>
-    <div class="pc-art c1" aria-hidden="true"><svg viewBox="0 0 400 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M120 74 C 170 20, 240 128, 290 74" stroke="#7a2a5f" stroke-width="3" fill="none" stroke-dasharray="7 7"></path><rect x="44" y="44" width="96" height="60" rx="10" fill="#fff"></rect><rect x="58" y="58" width="44" height="8" rx="4" fill="#c9a2bb"></rect><rect x="58" y="74" width="66" height="8" rx="4" fill="#e9dbe4"></rect><rect x="270" y="44" width="96" height="60" rx="10" fill="#fff"></rect><circle cx="294" cy="74" r="12" fill="#c9a2bb"></circle><rect x="314" y="64" width="40" height="8" rx="4" fill="#5c1f47"></rect><rect x="314" y="80" width="30" height="8" rx="4" fill="#e9dbe4"></rect><circle cx="205" cy="74" r="22" fill="#5c1f47"></circle><text x="205" y="82" text-anchor="middle" font-size="22" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">$</text></svg></div>
-    <div class="pc-body"><p class="pc-meta"><span class="chip acc">Conflict of interest</span><span>7 min read</span></p><h3>How to detect hidden financial relationships between vendors and physicians</h3><p class="pc-ex">Undisclosed vendor payments to credentialed practitioners create Stark Law and Anti-Kickback risk. A step-by-step approach to finding them before an auditor does.</p><span class="mlink">Read article <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div></article><article class="pcard" data-reveal=""><button type="button" class="pc-hit" data-post="stark-aks" aria-label="Read: Stark Law and Anti-Kickback: what your conflict of interest program should document"></button>
-    <div class="pc-art c1" aria-hidden="true"><svg viewBox="0 0 400 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M120 74 C 170 20, 240 128, 290 74" stroke="#7a2a5f" stroke-width="3" fill="none" stroke-dasharray="7 7"></path><rect x="44" y="44" width="96" height="60" rx="10" fill="#fff"></rect><rect x="58" y="58" width="44" height="8" rx="4" fill="#c9a2bb"></rect><rect x="58" y="74" width="66" height="8" rx="4" fill="#e9dbe4"></rect><rect x="270" y="44" width="96" height="60" rx="10" fill="#fff"></rect><circle cx="294" cy="74" r="12" fill="#c9a2bb"></circle><rect x="314" y="64" width="40" height="8" rx="4" fill="#5c1f47"></rect><rect x="314" y="80" width="30" height="8" rx="4" fill="#e9dbe4"></rect><circle cx="205" cy="74" r="22" fill="#5c1f47"></circle><text x="205" y="82" text-anchor="middle" font-size="22" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">$</text></svg></div>
-    <div class="pc-body"><p class="pc-meta"><span class="chip acc">Conflict of interest</span><span>6 min read</span></p><h3>Stark Law and Anti-Kickback: what your conflict of interest program should document</h3><p class="pc-ex">Disclosures, payment reviews, and case decisions: the records that show your conflict of interest monitoring works.</p><span class="mlink">Read article <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div></article><article class="pcard" data-reveal=""><button type="button" class="pc-hit" data-post="in-house" aria-label="Read: Bringing sanctions screening in-house: cost, effort, and audit readiness"></button>
-    <div class="pc-art c3" aria-hidden="true"><svg viewBox="0 0 400 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="140" y="20" width="120" height="124" rx="10" fill="#fff"></rect><rect x="176" y="12" width="48" height="16" rx="6" fill="#33363c"></rect><rect x="156" y="44" width="12" height="12" rx="3" fill="#33363c" stroke="#33363c" stroke-width="2"></rect><path d="m158.5 50 3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"></path><rect x="176" y="46" width="64" height="8" rx="4" fill="#dcd6cb"></rect><rect x="156" y="67" width="12" height="12" rx="3" fill="#33363c" stroke="#33363c" stroke-width="2"></rect><path d="m158.5 73 3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"></path><rect x="176" y="69" width="52" height="8" rx="4" fill="#dcd6cb"></rect><rect x="156" y="90" width="12" height="12" rx="3" fill="#33363c" stroke="#33363c" stroke-width="2"></rect><path d="m158.5 96 3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"></path><rect x="176" y="92" width="70" height="8" rx="4" fill="#dcd6cb"></rect><rect x="156" y="113" width="12" height="12" rx="3" fill="#fff" stroke="#33363c" stroke-width="2"></rect><rect x="176" y="115" width="46" height="8" rx="4" fill="#dcd6cb"></rect><circle cx="60" cy="40" r="34" fill="#cfc8ba" opacity=".6"></circle></svg></div>
-    <div class="pc-body"><p class="pc-meta"><span class="chip acc">Compliance programs</span><span>5 min read</span></p><h3>Bringing sanctions screening in-house: cost, effort, and audit readiness</h3><p class="pc-ex">Outsourced screening is expensive and slow to change. What it takes to run sanctions and exclusion screening in-house, and how teams significantly cut costs.</p><span class="mlink">Read article <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div></article><article class="pcard" data-reveal=""><button type="button" class="pc-hit" data-post="vendors" aria-label="Read: Sanctions and exclusion screening for vendors and contractors, not just employees"></button>
-    <div class="pc-art c0" aria-hidden="true"><svg viewBox="0 0 400 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="214" y="22" width="150" height="112" rx="10" fill="#fff"></rect><rect x="228" y="38" width="96" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="42" r="6" fill="#3f9b6b"></circle><rect x="228" y="61" width="70" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="65" r="6" fill="#3f9b6b"></circle><rect x="228" y="84" width="84" height="9" rx="4.5" fill="#e5484d"></rect><circle cx="348" cy="88" r="6" fill="#e5484d"></circle><rect x="228" y="107" width="60" height="9" rx="4.5" fill="#e7dfd6"></rect><circle cx="348" cy="111" r="6" fill="#3f9b6b"></circle><path d="M110 26 152 40v34c0 26-18 44-42 52-24-8-42-26-42-52V40z" fill="#ec6711"></path><path d="m92 76 13 13 26-28" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="40" cy="128" r="46" fill="#f3a76f" opacity=".45"></circle></svg></div>
-    <div class="pc-body"><p class="pc-meta"><span class="chip acc">Sanctions &amp; exclusions</span><span>5 min read</span></p><h3>Sanctions and exclusion screening for vendors and contractors, not just employees</h3><p class="pc-ex">Excluded vendors and contractors create the same exposure as excluded staff. How to build one screening program for your whole workforce and supply chain.</p><span class="mlink">Read article <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div></article><article class="pcard" data-reveal=""><button type="button" class="pc-hit" data-post="licensure" aria-label="Read: Primary source license verification: what continuous licensure monitoring should cover"></button>
-    <div class="pc-art c2" aria-hidden="true"><svg viewBox="0 0 400 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="110" y="26" width="180" height="104" rx="12" fill="#fff"></rect><circle cx="150" cy="68" r="20" fill="#9fd0b5"></circle><path d="M134 104c3-12 9-18 16-18s13 6 16 18" fill="#9fd0b5"></path><rect x="184" y="52" width="80" height="9" rx="4.5" fill="#2f7d55"></rect><rect x="184" y="70" width="60" height="9" rx="4.5" fill="#cfe9dc"></rect><rect x="184" y="88" width="70" height="9" rx="4.5" fill="#cfe9dc"></rect><circle cx="286" cy="34" r="20" fill="#3f9b6b"></circle><path d="m277 34 7 7 12-13" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="370" cy="130" r="40" fill="#9fd0b5" opacity=".5"></circle></svg></div>
-    <div class="pc-body"><p class="pc-meta"><span class="chip acc">Licensure</span><span>5 min read</span></p><h3>Primary source license verification: what continuous licensure monitoring should cover</h3><p class="pc-ex">Expired and restricted licenses are an easy audit finding. What to look for in license and certification monitoring. IntegrityShield-LCM is available now.</p><span class="mlink">Read article <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div></article><article class="pcard" data-reveal=""><button type="button" class="pc-hit" data-post="webinar-recap" aria-label="Read: Webinar recap: continuous sanctions and exclusion screening in practice"></button>
-    <div class="pc-art c4" aria-hidden="true"><svg viewBox="0 0 400 156" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="96" y="24" width="208" height="112" rx="12" fill="#fff"></rect><rect x="96" y="24" width="208" height="20" rx="10" fill="#f5c8a8"></rect><circle cx="200" cy="90" r="24" fill="#ec6711"></circle><path d="M193 78v24l20-12z" fill="#fff"></path><rect x="292" y="18" width="78" height="40" rx="10" fill="#c45410"></rect><rect x="304" y="31" width="54" height="7" rx="3.5" fill="#fff" opacity=".85"></rect><rect x="304" y="43" width="34" height="7" rx="3.5" fill="#fff" opacity=".6"></rect></svg></div>
-    <div class="pc-body"><p class="pc-meta"><span class="chip acc">Webinars</span><span>4 min read</span></p><h3>Webinar recap: continuous sanctions and exclusion screening in practice</h3><p class="pc-ex">Highlights and audience questions from our live session on continuous screening. The full recording goes to everyone who registers.</p><span class="mlink">Read article <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div></article></div>
-    <p class="bempty" hidden="">No articles match. Try another word, or <button type="button" class="link" data-bclear="">clear the filters</button>.</p>
-    <p class="note" style="margin-top:22px">Articles are placeholders for this demo. Full posts are coming soon.</p>
-  </div></section></main>
-<main class="page" id="page-tools" data-route="tools" hidden></main>
-<main class="page" id="page-partners" data-route="partners" hidden></main>
-<main class="page" id="page-roles" data-route="roles" hidden></main>
-<main class="page" id="page-contact" data-route="contact" hidden></main>
-<main class="page" id="page-checkout" data-route="checkout" hidden></main>
-<main class="page" id="page-faq" data-route="faq" hidden></main>
-<main class="page" id="page-privacy" data-route="privacy" hidden></main>
-<main class="page" id="page-terms" data-route="terms" hidden></main>
-<main class="page" id="page-cookies" data-route="cookies" hidden></main>
-<main class="page" id="page-accessibility" data-route="accessibility" hidden></main>
-<main class="page" id="page-security" data-route="security" hidden></main>
-<div class="drawer" id="drawer" hidden><div class="dr-scrim" data-close></div><aside class="dr-panel" role="dialog" aria-modal="true" aria-labelledby="drTitle"><div class="dr-top"><span class="dr-count"></span><button type="button" class="dr-x" data-close aria-label="Close">×</button></div><div class="dr-body" id="drBody"></div><div class="dr-nav"><button type="button" data-dprev></button><button type="button" data-dnext></button></div></aside></div>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div style="display:grid;gap:14px;align-content:start">
-        <a class="brand foot-logo" href="../" aria-label="IntegrityShield home"><img class="logo-img" src="../assets/logo.png" alt="IntegrityShield" width="147" height="36"></a>
-        <p style="max-width:34ch">IntegrityShield is a product of SureShield, Inc.</p>
-        <div class="foot-soc" aria-label="Follow SureShield"><a href="https://www.linkedin.com/company/sureshield" target="_blank" rel="noopener" aria-label="SureShield on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z"/></svg></a><a href="https://x.com/ShieldSure" target="_blank" rel="noopener" aria-label="SureShield on X"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78zm-1.08 16.2h1.7L7.4 4.73H5.58z"/></svg></a><a href="https://www.youtube.com/@sureshieldinc4561" target="_blank" rel="noopener" aria-label="SureShield on YouTube"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12z"/></svg></a><a href="https://www.instagram.com/sureshield.ai" target="_blank" rel="noopener" aria-label="SureShield on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></a><a href="https://www.facebook.com/people/SureShield-Inc/61584576941329/" target="_blank" rel="noopener" aria-label="SureShield on Facebook"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-4.5 1.79-4.5 4.6V11H7v4h2.5v7h4v-7h3l.5-4h-3.5V8.9c0-.6.4-.9 1-.9z"/></svg></a></div>
-        <a class="foot-pwr" href="https://sure-shield.com" rel="noopener" aria-label="Powered by SureShield"><span>Powered by</span><img src="data:image/webp;base64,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" data-dark="data:image/webp;base64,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" alt="SureShield" width="95" height="28"></a>
+<section id="book-demo" aria-labelledby="h-book-demo">
+    <div class="wrap">
+      <div class="cta-panel reveal">
+        <i class="blob blob--a" aria-hidden="true"></i><i class="blob blob--b" aria-hidden="true"></i>
+        <div class="cta-panel__copy">
+          <h2 id="h-book-demo">Know who you work with. Every day.</h2>
+          <p class="lede">Book a 30-minute demo and see what one night of screening looks like for your organization.</p>
+        </div>
+        <div class="cta-row"><a class="btn btn--white" href="../demo/">Book a demo</a><a class="btn btn--ghost-white" href="../pricing/">See plans</a></div>
       </div>
-      <div><h2 class="fh">Solutions</h2><ul><li><a href="../ses/">Healthcare Sanctions &amp; Exclusions</a></li><li><a href="../coi/">Conflict of Interest</a></li><li><a href="../licensure/">Licensure &amp; Credentials</a></li><li><a href="../pricing/">Pricing</a></li></ul></div>
-      <div><h2 class="fh">Company</h2><ul><li><a href="../why/">Why IntegrityShield</a></li><li><a href="../security/">Security &amp; trust</a></li><li><a href="../partners/">Partner with us</a></li><li><a href="../roles/">Who IntegrityShield helps</a></li><li><a href="../about/">About IntegrityShield</a></li><li><a href="../team/">Our team</a></li><li><a href="../contact/">Contact us</a></li></ul></div>
-      <div><h2 class="fh">Resources</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../faq/">FAQs</a></li><li><a href="https://phphealthcare.sure-shield.com/" target="_blank" rel="noopener">Free PHP2Shell scan for healthcare</a></li><li><a href="https://us-healthcare-cyber-resilience-report.sure-shield.com/" target="_blank" rel="noopener">US Healthcare Cyber Resilience Report</a></li><li><a href="https://m365reports.sure-shield.com/" target="_blank" rel="noopener">Microsoft 365 Security Snapshot</a></li></ul></div>
-      <div><h2 class="fh">Contact</h2><address>3343 Peachtree Rd NE, Ste 145-1564<br>Atlanta, GA 30326<br><span class="sel">1-800-604-1354</span><br><span class="sel">info@sureshield.ai</span></address></div>
     </div>
-    <div class="fbase"><span>© 2026 SureShield, Inc.</span><span><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../cookies/">Cookies</a> · <a href="../accessibility/">Accessibility</a> · <a href="../security/">Security</a> · <a href="../faq/">FAQs</a></span><span>Product views use illustrative data. <button type="button" class="replay" data-replay>Replay intro</button> · <a class="replay" href="../404.html" data-404-link>View 404 page</a></span></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer__top">
+    <div class="footer__brand">
+      <a class="brand" href="../"><img class="brand__img lg--l" src="../assets/logos/integrityshield.webp" width="261" height="64" alt="IntegrityShield home" loading="lazy" decoding="async"><img class="brand__img lg--d" src="../assets/logos/integrityshield-dark.webp" width="261" height="64" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
+      <p>IntegrityShield is a product of SureShield, Inc.</p>
+      <div class="news" id="newsletter">
+        <form class="news__form" novalidate data-form="newsletter" data-send="newsletter">
+          <label class="field-label" for="news-email">Newsletter signup</label>
+          <div class="news__row">
+            <input id="news-email" name="email" type="email" autocomplete="email" placeholder="you@organization.org" required aria-describedby="news-error">
+            <button class="btn btn--small" type="submit">Sign up</button>
+          </div>
+          <label class="consent" for="news-consent"><input id="news-consent" name="consent" type="checkbox" required><span>Send me SureShield news, new offerings, and updates. Unsubscribe anytime. I agree to the <a href="../privacy/">Privacy Policy</a>.</span></label>
+          <p class="field-error" id="news-error" role="alert"></p>
+          <div class="trap" aria-hidden="true"><label>Leave this empty<input type="text" name="ish_trap_x" tabindex="-1" autocomplete="off"></label></div>
+        </form>
+        <div class="news__done" role="status">
+          <svg aria-hidden="true"><use href="#i-check"/></svg>
+          <p><strong>You’re on the list.</strong> SureShield news, new offerings, and updates will arrive at <span data-echo="email"></span>.</p>
+        </div>
+      </div>
+    </div>
+    <nav class="footer__cols" aria-label="Footer">
+      <div>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="../platform/">Platform</a></li>
+          <li><a href="../products/hses/">HSES, sanctions and exclusions screening</a></li>
+          <li><a href="../products/hcoi/">HCOI, conflict of interest screening</a></li>
+          <li><a href="../products/hlcm/">HLCM, licensure and credential monitoring</a></li>
+          <li><a href="../free-checks/">Free checks</a></li>
+          <li><a href="../pricing/">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          <li><a href="../solutions/compliance/">Compliance officers</a></li>
+          <li><a href="../solutions/human-resources/">HR and onboarding</a></li>
+          <li><a href="../solutions/credentialing/">Credentialing and medical staff</a></li>
+          <li><a href="../solutions/supply-chain/">Supply chain and procurement</a></li>
+          <li><a href="../solutions/finance/">Finance and revenue cycle</a></li>
+          <li><a href="../solutions/risk-and-legal/">Risk and legal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="../why/">Why IntegrityShield</a></li>
+          <li><a href="../about/">About IntegrityShield</a></li>
+          <li><a href="../team/">Our team</a></li>
+          <li><a href="../security/">Security and trust</a></li>
+          <li><a href="../partners/">Partner with us</a></li>
+          <li><a href="../contact/">Contact sales</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../faq/">FAQs</a></li>
+          <li><a href="../webinars/">Webinars</a></li>
+          <li><a href="../demo/">Book a demo</a></li>
+          <li><a href="https://app.sure-shield.com/">Log in</a></li>
+        </ul>
+        <address class="contact-lines">
+          <span>3343 Peachtree Rd NE, Ste 145-1564</span>
+          <span>Atlanta, GA 30326</span>
+          <a href="tel:18006041354">1-800-604-1354</a>
+          <a href="mailto:info@sureshield.ai">info@sureshield.ai</a>
+        </address>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer__bottom">
+    <div class="footer__legal">
+      <span>© 2026 SureShield, Inc.</span>
+      <a href="../privacy/">Privacy</a>
+      <a href="../terms/">Terms</a>
+      <a href="../accessibility/">Accessibility</a>
+      <a href="../cookies/">Cookie settings</a>
+      <span>Product views use illustrative data.</span>
+    </div>
+    <div class="social">
+      <a href="https://www.linkedin.com/company/sureshield" rel="noopener">LinkedIn</a>
+      <a href="https://x.com/ShieldSure" rel="noopener">X</a>
+      <a href="https://www.youtube.com/@sureshieldinc4561" rel="noopener">YouTube</a>
+      <a href="https://www.instagram.com/sureshield.ai" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/people/SureShield-Inc/61584576941329/" rel="noopener">Facebook</a>
+    </div>
   </div>
 </footer>
-<script src="../assets/site.js?v=202612041638"></script>
+
+
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

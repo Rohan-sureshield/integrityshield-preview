@@ -1,0 +1,37 @@
+# IntegrityShield
+
+> IntegrityShield is healthcare integrity screening software from SureShield, Inc. (Atlanta, Georgia). It continuously screens employees, contractors, vendors, and healthcare practitioners against official sanctions and exclusion lists, CMS Open Payments, and licensing boards, and keeps a complete audit trail.
+
+IntegrityShield has three solutions, sold separately or together on one platform:
+
+- HSES, healthcare sanctions and exclusions screening: nightly screening against OIG LEIE, SAM.gov, the FDA debarment list, and 47 state Medicaid exclusion lists (100+ federal and state sources), plus an immediate rescreen when a record is added or changed. Identity matching on NPI, date of birth, and address reduces false positives.
+- HCOI, healthcare conflict of interest monitoring: matches vendors and credentialed practitioners against CMS Open Payments, shows every reported payment by amount, year, and type, and works suspect cases from open to closed, with audit-ready reports for the Stark Law, the Anti-Kickback Statute, and the Sunshine Act.
+- HLCM, healthcare licensure and credential monitoring: verifies licenses and board certifications at the primary source with 80+ licensing boards and regulators in the USA, Canada, and Australia, with automated primary source verification (PSV) documentation and reminders before a license lapses.
+
+Plans: a Free plan for up to 25 records per solution (no credit card), Essential, Essential Plus, Essential PRO, and Enterprise. Annual billing saves 20%. Two or more solutions get an extra 25% bundle discount. Integrations include Workday and MD-Staff, plus an API.
+
+Contact: 1-800-604-1354, info@sureshield.ai, 3343 Peachtree Rd NE, Ste 145-1564, Atlanta, GA 30326.
+
+## Products
+- [Products overview](https://integrityshield.io/products/): the three solutions side by side
+- [HSES, sanctions and exclusions screening](https://integrityshield.io/products/hses/)
+- [HCOI, conflict of interest monitoring](https://integrityshield.io/products/hcoi/)
+- [HLCM, licensure and credential monitoring](https://integrityshield.io/products/hlcm/)
+- [Platform](https://integrityshield.io/platform/): one roster, one audit trail, integrations, partners
+- [Pricing](https://integrityshield.io/pricing/): every plan and discount
+
+## Try it
+- [Free checks](https://integrityshield.io/free-checks/): free exclusion check and free license check, no account needed
+- [Book a demo](https://integrityshield.io/demo/): 30-minute live demo
+
+## Who it helps
+- [Solutions by role and organization](https://integrityshield.io/solutions/): compliance, HR, credentialing, supply chain, finance, risk and legal; hospitals and health systems, physician groups, ACOs
+
+## Company
+- [Why IntegrityShield](https://integrityshield.io/why/)
+- [About](https://integrityshield.io/about/)
+- [Team](https://integrityshield.io/team/)
+- [Security and trust](https://integrityshield.io/security/)
+- [Partners and integrations](https://integrityshield.io/partners/): TimeSmart.AI, HapiCare, Compliancy Group; Workday, MD-Staff; API licensing
+- [FAQs](https://integrityshield.io/faq/)
+- [Contact](https://integrityshield.io/contact/)
